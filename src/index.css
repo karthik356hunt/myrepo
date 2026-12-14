@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Fraunces", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.concierge-prose h1,
+.concierge-prose h2,
+.concierge-prose h3 {
+  font-family: var(--font-serif);
+  color: #0f172a;
+  font-weight: 600;
+  margin-top: 1.15em;
+  margin-bottom: 0.45em;
+  line-height: 1.3;
+}
+
+.concierge-prose h1:first-child,
+.concierge-prose h2:first-child,
+.concierge-prose h3:first-child {
+  margin-top: 0;
+}
+
+.concierge-prose h2 {
+  font-size: 1.125rem;
+}
+
+.concierge-prose h3 {
+  font-size: 1rem;
+}
+
+.concierge-prose p {
+  margin-bottom: 0.75em;
+  line-height: 1.65;
+  color: #1e293b;
+}
+
+.concierge-prose p:last-child {
+  margin-bottom: 0;
+}
+
+.concierge-prose ul,
+.concierge-prose ol {
+  margin: 0.6em 0 0.85em 1.25em;
+  color: #1e293b;
+}
+
+.concierge-prose ul {
+  list-style-type: disc;
+}
+
+.concierge-prose ol {
+  list-style-type: decimal;
+}
+
+.concierge-prose li {
+  margin-bottom: 0.4em;
+  line-height: 1.6;
+}
+
+.concierge-prose strong {
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.concierge-prose a {
+  color: #14532d;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.concierge-prose a:hover {
+  color: #166534;
+}
